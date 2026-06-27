@@ -1,5 +1,7 @@
 # jetson_csi_cam
 
+> **Language / Langue :** [English](README.md) · [Français](README.fr.md)
+
 ROS2 driver for CSI stereo cameras on **Jetson Orin Nano** (JetPack 5+).  
 IMX219 (Raspberry Pi Camera v2 compatible) — sensor-id 0 and 1.  
 Uses `gi.repository.Gst` — **no OpenCV GStreamer build required**.
